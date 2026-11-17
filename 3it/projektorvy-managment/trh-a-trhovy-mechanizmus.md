@@ -17,7 +17,7 @@
       - **valuty** - hotovostné meny iných štátov
       - **devíze** - bezhotovostné meny iných štátov
     - **trh drahých kovov**
-      - 1 **trójský unca** = 31,1 gramov
+      - 1 **trójska unca** = 31,1 gramov
     - **poistný trh**
       - obchod s poistením a zaistením
       - **zaistenie** je poistenie poisťovní
@@ -60,6 +60,15 @@
   - voľná tvorba cien
   - trhové správanie sa každého subjektu
 - trhový mechanizmus rieši:
+
+```mermaid
+flowchart TD
+    TTS["Trh tovarov a služieb"] --> D["Domácnosti"]
+    D --> TVF["Trh výrobných faktorov"]
+    TVF --> P["Podniky"]
+    P --> TTS
+```
+
   - proces tvorby dopytu
   - proces tvorby ponuky
   - proces tvorby ceny

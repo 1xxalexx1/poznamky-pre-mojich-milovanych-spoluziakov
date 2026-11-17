@@ -9,16 +9,44 @@
     - nastáva vtedy ak je dopyt väčší ako ponuka
     - konkurencia medzi spotrebiteľmi zvyšuje cenu
   - konkurencia na strane ponuky
+    - výrobcovia
     - nastáva vtedy ak je ponuka väčšia ako dopyt
     - motivuje výrobcov
     - každý chce mať čo najvyšší zisk a vyradiť konkurentov
     - používajú na to rôzne metódy a na základe toho rozdelujeme konkurenciu na cenovú a necenovú
       - cenová spočíva v zdanlivo nezmyselnom znižovaní cien výrobkov ak keď je po nich dopyt
-        - chcú tým prilátať zákazníkov a dúfajú že konkurenti sa nebudú vedieť prispôsobiť novým cenám a skrachujú 
+        - chcú tým prilátať zákazníkov a dúfajú že konkurenti sa nebudú vedieť prispôsobiť novým cenám a skrachujú
         - tým by ovládli trh, mohli by si diktovať podmienky a zvišovať ceny
       - necenová
         - kvalita
         - záruka, servis
-        - značka
+        - značka, história firmy
+        - ekológia (ekologický výrobok)
+        - recenzie
+        - reklama
+        - prístup zamestnancov
         - obal
         - úver
+  - konkurencia medzi dopytom a ponukov
+    - spotrebitelia chcú kúpiť čo najlacnejšie, výrobcovia chcú predať čo najdrahšie, ich záujmi sú protichodné a rovnovážna cena je cena kompromisu
+  - konkurencia z hľadiska podmienok na trhu
+    - *rozoznávame dokonalú a nedokonalú konkurenciu*
+    - **dokonalá**
+      - reálne neexistuje
+      - predstavuje situáciu kedy:
+        - na trhuje je veľké množstvo výrobcov
+        - vyrábajú podobný výrobok
+        - vstup do odvetvia je voľný
+        - cena je stále rovnaká
+        - jedinou možnosťou ako konkurovať je znižovanie nákladov
+    - **nedokonalá**
+      - reálne existuje
+      - **monopolistická**
+        - nie je to monopol
+        - vzniká vtedy ak je na trhu veľa malých výrobcov a vstup do odvetvia je voľný
+        - napríklad maloobchodný predaj potravín
+      - **oligopol**
+        - znamená niekoľko predávajúcich, majú veľkú ekonomickú silu takže bránia ostatným vstúpiť do odvetvia
+      - **absolutný monopol**
+        - vzniká vtedy keď v odvetvý ostáva jediný výrobca ktorý má absolutnú moc nad spotrebiteľom
+        - je protipolom dokonalej konkurencie

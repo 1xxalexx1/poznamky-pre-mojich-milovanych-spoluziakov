@@ -23,4 +23,9 @@
 ## Odborný výklad
 - základný útvar náučného štýlu
 - využíva sa najviac výkladový slohový postup - jeho cieľom je vysvetliť alebo poučiť; opisný alebo rozprávací
-- 
+
+
+- úvod  - predstavenie témy + dôvod na výber témy
+- jadro - vstup do problematiky
+        - analýza témy, autora alebo umeleckého obdobia
+- záver - zhrnutie - význam
