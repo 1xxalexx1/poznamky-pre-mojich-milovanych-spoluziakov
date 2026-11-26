@@ -34,3 +34,24 @@
 - od viacerých fylozofov a vedcov si zobrali myšlienky a postoje
 	- od Charlsa Darwina si zobrali myšlienku o prežívaní rôznych živých organizmov ktoré niektoré z nich sa dokážu lepšie prispôsobiť na život
         - túto myšlienku preniesli na národy
+
+# Komunizmus 
+
+- pochádza z latinského slova komunis čo znamená spoločný
+- predstavuje ideológiu ktorej cielom je dosiahnúť beztriedne spoločenské usporiadanie a výrobné prostriedky majú byť tiež v spoločnom vlastníctve
+- dlhodobo v spoločnosti je zaužívaný trojstupňový sociálny status
+  - ide o vyššiu triedu ktorá sa vyznačuje rozsiahlimi majetkami, vyšším vzdelaním a vplyvom na chod štátu
+- stredná trieda
+  - má priemerné alebo tesne podpriemerné vlastnícke vzťahy, tvorí najväčšiu skupinu obyvateľstva s priemernou vzdelanosťou
+- nižšia trieda
+  - vyznačuje sa nižšou platovou schopnosťou a nižším vzdelaním 
+- komunizmus hlása beztriednu spoločnosť
+- vo svojeje najvyššej forme, komunizmus nebol nikdy dosiahnutý na úrovni štátu
+- nižšia forma komunizmu sa nazýva socializmus
+- množstvo osobností, spisovateľov a politických aktivistov vyslovili kritiku komunizmu
+- najvýznamnješí predstavitelia:
+  - Alexnder Solženicyn
+  - Václav Havel
+  - socíalny vedec Richard Pipes
+  - Antikomunistický Lavičiar Ignácio Solóne
+- komunistický režim je považovaný za utopiu a komunistický politici na dosiahnutie svojich cielov použili všetky druhz násilia
